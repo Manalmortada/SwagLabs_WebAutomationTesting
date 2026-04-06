@@ -1,0 +1,13 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="EndToEndSuite">
+    <listeners>
+        <listener class-name="Listeners.IInvokedMethodListenerClass"/>
+        <listener class-name="Listeners.ITestResultListenerClass"/>
+    </listeners>
+    <test name="EndToEndScenarios">
+        <classes>
+            <class name="Tests.endtoend.PositiveScenarios"/>
+            <class name="Tests.endtoend.NegativeScenarios"/>
+        </classes>
+    </test>
+</suite>

@@ -1,0 +1,32 @@
+[INFO] 14-08-2025 01:40:56 [main] [Tests.endtoend.PositiveScenarios.setUp(PositiveScenarios.java:44)] - browser chrome is opened
+[INFO] 14-08-2025 01:41:02 [main] [Tests.endtoend.PositiveScenarios.setUp(PositiveScenarios.java:46)] - Swag labs website is opened
+[INFO] 14-08-2025 01:41:02 [main] [Listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:22)] - Test Case setUp passed
+[INFO] 14-08-2025 01:41:08 [main] [Listeners.ITestResultListenerClass.onTestStart(ITestResultListenerClass.java:9)] - Test CasecompleteOrderS1started
+[INFO] 14-08-2025 01:41:11 [main] [Tests.endtoend.PositiveScenarios.completeOrderS1(PositiveScenarios.java:71)] - manal mortada 12345
+[INFO] 14-08-2025 01:41:12 [main] [Listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:22)] - Test Case completeOrderS1 passed
+[INFO] 14-08-2025 01:41:12 [main] [Listeners.ITestResultListenerClass.onTestSuccess(ITestResultListenerClass.java:13)] - Test CasecompleteOrderS1passed
+[INFO] 14-08-2025 01:41:14 [main] [Listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:22)] - Test Case quit passed
+[INFO] 14-08-2025 01:41:18 [main] [Tests.endtoend.PositiveScenarios.setUp(PositiveScenarios.java:44)] - browser chrome is opened
+[INFO] 14-08-2025 01:41:20 [main] [Tests.endtoend.PositiveScenarios.setUp(PositiveScenarios.java:46)] - Swag labs website is opened
+[INFO] 14-08-2025 01:41:20 [main] [Listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:22)] - Test Case setUp passed
+[INFO] 14-08-2025 01:41:22 [main] [Listeners.ITestResultListenerClass.onTestStart(ITestResultListenerClass.java:9)] - Test CasecompleteOrderS3started
+[INFO] 14-08-2025 01:41:24 [main] [Tests.endtoend.PositiveScenarios.completeOrderS3(PositiveScenarios.java:140)] - manal mortada 12345
+[INFO] 14-08-2025 01:41:27 [main] [Tests.endtoend.PositiveScenarios.completeOrderS3(PositiveScenarios.java:161)] - manal mortada 12345
+[INFO] 14-08-2025 01:41:28 [main] [Listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:22)] - Test Case completeOrderS3 passed
+[INFO] 14-08-2025 01:41:28 [main] [Listeners.ITestResultListenerClass.onTestSuccess(ITestResultListenerClass.java:13)] - Test CasecompleteOrderS3passed
+[INFO] 14-08-2025 01:41:29 [main] [Listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:22)] - Test Case quit passed
+[INFO] 14-08-2025 01:41:31 [main] [Tests.endtoend.PositiveScenarios.setUp(PositiveScenarios.java:44)] - browser chrome is opened
+[INFO] 14-08-2025 01:41:33 [main] [Tests.endtoend.PositiveScenarios.setUp(PositiveScenarios.java:46)] - Swag labs website is opened
+[INFO] 14-08-2025 01:41:33 [main] [Listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:22)] - Test Case setUp passed
+[INFO] 14-08-2025 01:41:36 [main] [Listeners.ITestResultListenerClass.onTestStart(ITestResultListenerClass.java:9)] - Test CasecompleteOrderWithEditS2started
+[INFO] 14-08-2025 01:41:38 [main] [Tests.endtoend.PositiveScenarios.completeOrderWithEditS2(PositiveScenarios.java:106)] - manal mortada 12345
+[INFO] 14-08-2025 01:41:39 [main] [Listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:22)] - Test Case completeOrderWithEditS2 passed
+[INFO] 14-08-2025 01:41:40 [main] [Listeners.ITestResultListenerClass.onTestSuccess(ITestResultListenerClass.java:13)] - Test CasecompleteOrderWithEditS2passed
+[INFO] 14-08-2025 01:41:42 [main] [Listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:22)] - Test Case quit passed
+[INFO] 14-08-2025 01:41:44 [main] [Tests.endtoend.NegativeScenarios.setUp(NegativeScenarios.java:45)] - browser chrome is opened
+[INFO] 14-08-2025 01:41:48 [main] [Tests.endtoend.NegativeScenarios.setUp(NegativeScenarios.java:47)] - Swag labs website is opened
+[INFO] 14-08-2025 01:41:48 [main] [Listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:22)] - Test Case setUp passed
+[INFO] 14-08-2025 01:41:49 [main] [Listeners.ITestResultListenerClass.onTestStart(ITestResultListenerClass.java:9)] - Test CasecompleteOrderNegativeS1started
+[INFO] 14-08-2025 01:41:51 [main] [Tests.endtoend.NegativeScenarios.completeOrderNegativeS1(NegativeScenarios.java:73)] -   
+[INFO] 14-08-2025 01:41:51 [main] [Listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:19)] - Test Case completeOrderNegativeS1 failed
+[INFO] 14-08-2025 01:41:53 [main] [Listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:22)] - Test Case quit passed
