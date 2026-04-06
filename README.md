@@ -38,7 +38,7 @@ SwagLabs-Automation/
 ## ▶️ How to Run Tests
 1. Clone the repository:
 ```bash
-git clone https://github.com/your-username/your-repo-name.git
+git clone https://github.com/Manalmortada/SwagLabs_WebAutomationTesting.git
 2. Open the project in IntelliJ or Eclipse
 3. Install dependencies using Maven :
     mvn clean install
@@ -51,6 +51,3 @@ To generate and view Allure report :
 🌐 Demo Website
 https://www.saucedemo.com/
 
-
-
-https://github.com/Manalmortada/SwagLabs_WebAutomationTesting.git
